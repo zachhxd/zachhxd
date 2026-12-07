@@ -4,6 +4,6 @@
   
   ![](https://readme-typing-svg.demolab.com?font=Caveat+Code&size=25&pause=15&color=f6f3ae&center=true&vCenter=true&width=500&lines=+made+of+meat+!!) 
 
-[the best person evr :33](https://github.com/gaburguersnail)
+[the best person evr :33](https://github.com/gaburgersnail)
 
 wip
