@@ -6,4 +6,5 @@
 
 [the best person evr :33](https://github.com/gaburgersnail)
 
-wip
+
+friendly reminders that 1 this is a wip and 2 i am very sensitive when it comes 2 being rude w me when its abt smth im clearly excited abt ^_^ .
